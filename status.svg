@@ -186,7 +186,7 @@
     
     <text y="25" class="body-text">
         <tspan x="5" fill="#81A1C1">TOTAL_COMMITS_ </tspan>
-        <tspan fill="#A3BE8C" font-weight="bold">27</tspan>
+        <tspan fill="#A3BE8C" font-weight="bold">28</tspan>
     </text>
 
     <text y="45" class="body-text">
@@ -201,7 +201,7 @@
     <text x="5" y="140" class="body-text" font-size="10px" fill="#4C566A">[ Live Traffic Pulse ]</text>
 
     <g transform="translate(5, 75)">
-        <path d="M 0,31.4 L 5,31.6 L 10,29.9 L 15,29.9 L 20,32.7 L 25,35.0 L 30,35.0 L 35,31.4 L 40,27.3 L 45,26.0 L 50,26.9 L 55,26.4 L 60,22.3 L 65,16.4 L 70,12.5 L 75,12.3 L 80,13.2 L 85,12.0 L 90,8.0 L 95,5.0 L 100,5.0 L 105,7.5 L 110,10.5 L 115,10.6 L 120,9.1 L 125,9.5 L 130,13.7 L 135,19.4 L 140,22.9 L 145,23.1 L 150,22.7 L 155,25.0 L 160,30.0 L 165,34.1 L 170,34.5 L 175,32.0 L 180,30.3 L 185,31.6 L 190,33.9 L 195,33.7 L 200,29.7 L 205,24.5 L 210,21.8 L 215,21.9 L 220,21.9 L 225,18.8 L 230,13.3 L 235,8.9 L 240,8.2 L 245,9.9 L 250,10.3" fill="none" stroke="#B48EAD" stroke-width="2" style="filter: drop-shadow(0px 0px 4px rgba(180, 142, 173, 0.5));"/>
+        <path d="M 0,33.3 L 5,33.0 L 10,30.8 L 15,30.4 L 20,32.9 L 25,35.0 L 30,34.1 L 35,29.5 L 40,25.2 L 45,24.1 L 50,24.8 L 55,23.7 L 60,19.1 L 65,13.3 L 70,10.3 L 75,10.9 L 80,11.9 L 85,10.1 L 90,6.2 L 95,5.0 L 100,5.3 L 105,9.3 L 110,11.7 L 115,11.2 L 120,10.1 L 125,12.2 L 130,17.6 L 135,22.8 L 140,24.8 L 145,24.1 L 150,24.6 L 155,28.2 L 160,33.1 L 165,35.0 L 170,33.6 L 175,30.8 L 180,30.5 L 185,32.6 L 190,33.7 L 195,30.9 L 200,25.5 L 205,21.4 L 210,20.7 L 215,21.3 L 220,19.4 L 225,14.3 L 230,9.2 L 235,7.5 L 240,9.1 L 245,10.3 L 250,8.5" fill="none" stroke="#B48EAD" stroke-width="2" style="filter: drop-shadow(0px 0px 4px rgba(180, 142, 173, 0.5));"/>
     </g>
     
     </g>
